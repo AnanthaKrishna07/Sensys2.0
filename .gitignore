@@ -10,5 +10,14 @@ backend/uploads/
 *.mp4
 *.jpg
 
-# Secrets
+# Large AI Models (Hosted on Hugging Face)
+backend/models/trained_text_model/model.safetensors
+
+# Secrets & Config
 .env
+.DS_Store
+
+# IDE & OS specific
+.vscode/
+.idea/
+.ipynb_checkpoints/
