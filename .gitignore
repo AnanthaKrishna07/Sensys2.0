@@ -1,0 +1,14 @@
+# Environments
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Uploads
+backend/uploads/
+*.wav
+*.mp4
+*.jpg
+
+# Secrets
+.env
